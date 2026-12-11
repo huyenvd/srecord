@@ -1,0 +1,78 @@
+{
+  "ads_enabled": true,
+  "banner_enabled": true,
+  "banner_min_opens": 1,
+  "interstitial_enabled": true,
+  "interstitial_every_clicks": 20,
+  "interstitial_min_interval_seconds": 120,
+  "interstitial_ad_units": {
+    "android": "ca-app-pub-2094280494576498/6217347881",
+    "ios": "ca-app-pub-2094280494576498/4934562516"
+  },
+  "banner_by_screen": {
+    "home": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/8168723802",
+        "ios": "ca-app-pub-2094280494576498/9092144428"
+      }
+    },
+    "reports": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/6606736838",
+        "ios": "ca-app-pub-2094280494576498/4910511780"
+      }
+    },
+    "settings": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/6439215875",
+        "ios": "ca-app-pub-2094280494576498/7345103439"
+      }
+    },
+    "information": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/1186889198",
+        "ios": "ca-app-pub-2094280494576498/3429909152"
+      }
+    },
+    "recordList": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/9751774924",
+        "ios": "ca-app-pub-2094280494576498/2172667808"
+      }
+    },
+    "recordDetail": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/4437362350",
+        "ios": "ca-app-pub-2094280494576498/8630264946"
+      }
+    },
+    "shops": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/2942823996",
+        "ios": "ca-app-pub-2094280494576498/1047288390"
+      }
+    },
+    "storage": {
+      "enabled": true,
+      "min_opens": 1,
+      "ad_units": {
+        "android": "ca-app-pub-2094280494576498/5419271536",
+        "ios": "ca-app-pub-2094280494576498/9689689034"
+      }
+    }
+  }
+}

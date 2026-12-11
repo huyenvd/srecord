@@ -1,0 +1,28 @@
+{
+  "packages": [
+    {
+      "id": "monthly",
+      "enabled": true,
+      "titles": { "vi": "Gói tháng", "en": "Monthly" },
+      "billing_period": "P1M",
+      "android_product_id": "srecord_monthly",
+      "ios_product_id": "srecord_monthly"
+    },
+    {
+      "id": "quarterly",
+      "enabled": true,
+      "titles": { "vi": "Gói quý", "en": "Quarterly" },
+      "billing_period": "P3M",
+      "android_product_id": "srecord_quarterly",
+      "ios_product_id": "srecord_quarterly"
+    },
+    {
+      "id": "yearly",
+      "enabled": true,
+      "titles": { "vi": "Gói năm", "en": "Yearly" },
+      "billing_period": "P1Y",
+      "android_product_id": "srecord_yearly",
+      "ios_product_id": "srecord_yearly"
+    }
+  ]
+}
