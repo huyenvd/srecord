@@ -3,26 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Share app</title>
-    <script>
-        window.onload = function () {
-            // Kiểm tra hệ điều hành
-            if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) {
-                window.location.href = "https://apps.apple.com/app/id6695760209";
-            } else if (/Android/i.test(navigator.userAgent)) {
-                window.location.href = "https://play.google.com/store/apps/details?id=global.s.record";
-            } else if (/Macintosh/i.test(navigator.userAgent)) {
-                window.location.href = "https://apps.apple.com/app/id6698896928";
-            } else if (/Windows/i.test(navigator.userAgent)) {
-                window.location.href = "https://drive.google.com/drive/folders/1L_FHnqwyptuoeVZj4FZ7OBRl3mf6iHlo?usp=sharing";
-            } else {
-                // Thông báo hoặc redirect đến trang mặc định
-                document.body.innerHTML = "<h1>Vui lòng sử dụng thiết bị iOS, Android, macOS hoặc Windows.</h1>";
-            }
-        };
-    </script>
+    <meta http-equiv="refresh" content="0; url=../index.html#about">
+    <title>S Record</title>
 </head>
 <body>
-    <h1>Đang chuyển hướng...</h1>
+    <p><a href="../index.html#about">Giới thiệu S Record</a></p>
 </body>
 </html>
