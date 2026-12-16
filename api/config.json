@@ -3,7 +3,7 @@
   "banner_enabled": true,
   "banner_min_opens": 1,
   "interstitial_enabled": true,
-  "interstitial_every_clicks": 20,
+  "interstitial_every_clicks": 10,
   "interstitial_min_interval_seconds": 120,
   "interstitial_ad_units": {
     "android": "ca-app-pub-2094280494576498/6217347881",
