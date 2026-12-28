@@ -1,28 +1,51 @@
 {
+  "android_package_id": "global.s.record",
+  "ios_bundle_id": "global.s.record",
   "packages": [
     {
       "id": "monthly",
       "enabled": true,
-      "titles": { "vi": "Gói tháng", "en": "Monthly" },
+      "titles": {
+        "vi": "Gói tháng",
+        "en": "Monthly"
+      },
       "billing_period": "P1M",
       "android_product_id": "srecord_monthly",
-      "ios_product_id": "srecord_monthly"
+      "ios_product_id": "srecord_monthly",
+      "prices": {
+        "vi": "79.000 ₫ / tháng",
+        "en": "VND 79,000 / month"
+      }
     },
     {
       "id": "quarterly",
       "enabled": true,
-      "titles": { "vi": "Gói quý", "en": "Quarterly" },
+      "titles": {
+        "vi": "Gói quý",
+        "en": "Quarterly"
+      },
       "billing_period": "P3M",
       "android_product_id": "srecord_quarterly",
-      "ios_product_id": "srecord_quarterly"
+      "ios_product_id": "srecord_quarterly",
+      "prices": {
+        "vi": "189.000 ₫ / 3 tháng",
+        "en": "VND 189,000 / 3 months"
+      }
     },
     {
       "id": "yearly",
       "enabled": true,
-      "titles": { "vi": "Gói năm", "en": "Yearly" },
+      "titles": {
+        "vi": "Gói năm",
+        "en": "Yearly"
+      },
       "billing_period": "P1Y",
       "android_product_id": "srecord_yearly",
-      "ios_product_id": "srecord_yearly"
+      "ios_product_id": "srecord_yearly",
+      "prices": {
+        "vi": "789.000 ₫ / năm",
+        "en": "VND 789,000 / year"
+      }
     }
   ]
 }
